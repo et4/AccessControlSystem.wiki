@@ -31,10 +31,10 @@
 
 [localhost:8182/action?cardId=12&date=105&event=IN](http://localhost:8182/action?cardId=12&date=105&event=IN)
 
-[localhost:8182/action?cardId=12&date=110&event=IN](http://localhost:8182/action?cardId=12&date=110&event=IN)
+[localhost:8182/action?cardId=12&date=110&event=OUT](http://localhost:8182/action?cardId=12&date=110&event=IN)
 
 [localhost:8182/action?cardId=12&date=113&event=IN](http://localhost:8182/action?cardId=12&date=113&event=IN)
 
-[localhost:8182/action?cardId=12&date=115&event=IN](http://localhost:8182/action?cardId=12&date=115&event=IN)
+[localhost:8182/action?cardId=12&date=115&event=OUT](http://localhost:8182/action?cardId=12&date=115&event=IN)
 
 [localhost:8182/getTimeInside?cardId=12&fromDateTime=100&toDateTime=150](http://localhost:8182/getTimeInside?cardId=12&fromDateTime=100&toDateTime=150)
