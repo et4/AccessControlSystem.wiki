@@ -37,4 +37,6 @@
 
 [localhost:8182/action?cardId=11&date=115&event=IN](http://localhost:8182/action?cardId=11&date=115&event=IN)
 
+[localhost:8182/getAnomalies?fromDateTime=100&toDateTime=120&times=4](http://localhost:8182/getAnomalies?fromDateTime=100&toDateTime=120&times=4)
+
 [localhost:8182/getTimeInside?cardId=11&fromDateTime=100&toDateTime=150](http://localhost:8182/getTimeInside?cardId=11&fromDateTime=100&toDateTime=150)
