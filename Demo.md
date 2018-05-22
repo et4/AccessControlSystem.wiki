@@ -15,7 +15,7 @@
 
 [localhost:8182/action?cardId=1&date=300&event=IN](http://localhost:8182/action?cardId=1&date=300&event=IN)
 
-[localhost:8182/setExceptionalAccess?cardId=1&groupId=5&access="FORBIDDEN"](http://localhost:8182/setExceptionalAccess?cardId=1&groupId=5&access="FORBIDDEN")
+[localhost:8182/setExceptionalAccess?cardId=1&groupId=5&access=FORBIDDEN](http://localhost:8182/setExceptionalAccess?cardId=1&groupId=5&access=FORBIDDEN)
 
 [localhost:8182/action?cardId=1&date=123&event=IN](http://localhost:8182/action?cardId=1&date=350&event=IN)
 
